@@ -1,0 +1,18 @@
+result = 0
+
+with open("input", "r") as f:
+    for bat_bank in f.read().split():
+        bbl = list(bat_bank)
+        b1 = max(bbl)
+        b1i = bbl.index(b1)
+
+        if b1i == len(bbl) - 1:
+            b2 = b1
+            bbl.pop()
+            b1 = max(bbl)
+        else:
+            b2 = max(bbl[b1i + 1 :])
+
+        result += int(str(b1) + str(b2))
+
+print("Result: " + str(result))
