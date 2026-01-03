@@ -87,7 +87,7 @@ while True:
                 temp_result += 1
                 matrix_2[y][x] = "."
 
-    # Check if no rolls could be removed and exits or update matrox for next round.
+    # Check if no rolls could be removed and exits loop or update matrix for next round.
     if temp_result == 0:
         break
     else:

@@ -10,6 +10,7 @@ t1 = [
     "38593856-38593862",
 ]
 
+# Part 1
 with open("input", "r") as f:
     for id_range in f.read().split(","):
         # print("ID range: " + id_range)
@@ -17,7 +18,7 @@ with open("input", "r") as f:
         for id in range(int(range_list[0]), int(range_list[1])):
             # print("ID: " + str(id))
             id_l = len(str(id))
-            # print("ID Lengh: " + str(id_l))
+            # print("ID Lengh: " + str(id_l))s
             if id_l % 2 == 0:
                 fh = str(id)[: int(id_l / 2)]
                 sh = str(id)[int(id_l / 2) :]
@@ -27,3 +28,11 @@ with open("input", "r") as f:
                     result += id
 
 print("Result: " + str(result))
+
+
+# Part 2
+with open("input", "r") as f:
+    for id_range in f.read().split(","):
+        range_list = id_range.split("-")
+        for id in range(int(range_list[0], int(range_list[1]))):
+            id_l = len(str(id))
